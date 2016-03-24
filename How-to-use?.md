@@ -2,7 +2,7 @@
 
 1. Include the header _`rang.hpp`_ from include directory
 2. Everything is available inside `rang` namespace, usage - `std::cout << rang::fg::blue << "Hello" ;`.
-3. Don't forget to reset the colors, usage - `std::cout << rang::bg::red << "RED" << rang::style::reset;`
+3. **Don't forget to reset the decorations**, usage - `std::cout << rang::bg::red << "RED" << rang::style::reset;`
 
 ---
 
