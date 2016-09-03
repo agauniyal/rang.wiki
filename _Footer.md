@@ -1,1 +1,1 @@
-rang website - https://agauniyal.github.io/rang/
+RANG WEBSITE - https://agauniyal.github.io/rang/
