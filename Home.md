@@ -2,4 +2,4 @@
 
 **Rang is a simple, modern & header only c++11 library for colors in your terminal**
 
-Welcome to the Rang wiki. Please choose your topic from the sidebar on the right.
+Welcome to the Rang wiki. Please choose your topic page from the sidebar on the right.
